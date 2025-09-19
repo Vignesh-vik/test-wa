@@ -1,0 +1,60 @@
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Keep your lockfile! (remove from ignore if present)
+# package-lock.json
+
+# --- Secrets / Config ---
+.env
+.env.*.local
+*.local.env
+
+# --- WhatsApp auth sessions (do NOT commit) ---
+.wwebjs_auth/
+.wwebjs_auth_*/     # alternate LocalAuth dirs
+.wwebjs_cache/
+
+# Venom/legacy sessions (if you still have them around)
+tokens/
+tokens/**
+
+# --- App data generated at runtime ---
+memory.json         # per-user chat history
+tasks.json          # extracted/assigned tasks store
+uploads/
+cache/
+tmp/
+*.tmp
+
+# Puppeteer/Chrome caches & profiles (varies by setup)
+.puppeteer/
+.puppeteer_cache/
+.local-chromium/
+chrome-profile/
+puppeteer_sessions/
+
+# --- Logs ---
+logs/
+*.log
+log.txt
+debug.log
+
+# --- Builds / Coverage (if you add tests/builds later) ---
+dist/
+build/
+coverage/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editors/IDE ---
+.vscode/
+*.code-workspace
+.idea/
+*.iml
